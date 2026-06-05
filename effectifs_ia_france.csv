@@ -1,0 +1,21 @@
+rang,entreprise,employes_linkedin,confiance,domaine,ville,source
+1,Contentsquare,1543,confirme,Analytics & experience numerique (IA),Paris,https://www.linkedin.com/company/contentsquare
+2,Dataiku,1325,confirme,Plateforme data science / MLOps,Paris,https://www.linkedin.com/company/dataiku
+3,Mistral AI,809,confirme,Modeles de langage (LLM) open-weight,Paris,https://www.linkedin.com/company/mistralai
+4,Hugging Face,731,confirme,Plateforme open-source ML,Paris / New York,https://www.linkedin.com/company/huggingface
+5,Shift Technology,616,confirme,IA detection de fraude (assurance),Paris,https://www.linkedin.com/company/shift-technology
+6,Photoroom,510,confirme,IA generative d'images,Paris,https://www.linkedin.com/company/photoroom
+7,Owkin,462,confirme,IA pour la sante / decouverte de medicaments,Paris / New York,https://www.linkedin.com/company/owkin
+8,Poolside,345,confirme,IA pour le code (LLM),Paris,https://www.linkedin.com/company/poolsideai
+9,iAdvize,230,confirme,IA conversationnelle (relation client),Nantes,https://www.linkedin.com/company/iadvize
+10,Meero,200,estime,IA traitement / retouche photo,Paris,https://www.linkedin.com/company/meero
+11,Doctrine,180,estime,IA juridique (legaltech),Paris,https://www.linkedin.com/company/doctrine
+12,Prophesee,130,confirme,Vision neuromorphique (IA embarquee),Paris,https://www.linkedin.com/company/chronocam
+13,Nabla,120,estime,IA assistant clinique (sante),Paris,https://www.linkedin.com/company/nabla-technologies
+14,H Company,80,estime,Agents IA / automatisation,Paris,https://www.linkedin.com/company/hcompany-ai
+15,Aqemia,71,confirme,IA + physique quantique (drug discovery),Paris,https://www.linkedin.com/company/aqemia
+16,LightOn,70,estime,IA generative pour l'entreprise (LLM),Paris,https://www.linkedin.com/company/lighton
+17,Dust,66,confirme,Agents IA pour l'entreprise,Paris,https://www.linkedin.com/company/dust-tt
+18,Bioptimus,60,estime,Modeles de fondation pour la biologie,Paris,https://www.linkedin.com/company/bioptimus
+19,Golem.ai,40,estime,IA traitement du langage (NLP),Paris,https://www.linkedin.com/company/golem.ai
+20,Kyutai,35,estime,Laboratoire de recherche IA open-science,Paris,https://www.linkedin.com/company/kyutai

@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "titre": "Les 20 plus grandes entreprises d'IA en France - effectifs (source LinkedIn)",
+    "date_collecte": "2026-06-05",
+    "devise_effectif": "nombre d'employes",
+    "note": "Effectifs approximatifs issus des fiches entreprise LinkedIn et des agregateurs qui exposent le compteur LinkedIn (Tracxn, LeadIQ, RocketReach, ZoomInfo). LinkedIn bloque le scraping automatise non authentifie : ces valeurs sont un instantane consolide a la date de collecte et peuvent varier selon la source. Champ 'confiance' : 'confirme' = valeur reportee directement par LinkedIn/agregateur ; 'estime' = ordre de grandeur reconstitue a partir de la tranche LinkedIn et d'autres signaux.",
+    "secteur": "Intelligence artificielle (entreprises et startups dont l'IA est le coeur de metier, basees ou fondees en France)"
+  },
+  "entreprises": [
+    {"nom": "Contentsquare", "domaine": "Analytics & experience numerique (IA)", "ville": "Paris", "employes_linkedin": 1543, "confiance": "confirme", "source": "https://www.linkedin.com/company/contentsquare"},
+    {"nom": "Dataiku", "domaine": "Plateforme data science / MLOps", "ville": "Paris", "employes_linkedin": 1325, "confiance": "confirme", "source": "https://www.linkedin.com/company/dataiku"},
+    {"nom": "Mistral AI", "domaine": "Modeles de langage (LLM) open-weight", "ville": "Paris", "employes_linkedin": 809, "confiance": "confirme", "source": "https://www.linkedin.com/company/mistralai"},
+    {"nom": "Hugging Face", "domaine": "Plateforme open-source ML", "ville": "Paris / New York", "employes_linkedin": 731, "confiance": "confirme", "source": "https://www.linkedin.com/company/huggingface"},
+    {"nom": "Shift Technology", "domaine": "IA detection de fraude (assurance)", "ville": "Paris", "employes_linkedin": 616, "confiance": "confirme", "source": "https://www.linkedin.com/company/shift-technology"},
+    {"nom": "Photoroom", "domaine": "IA generative d'images", "ville": "Paris", "employes_linkedin": 510, "confiance": "confirme", "source": "https://www.linkedin.com/company/photoroom"},
+    {"nom": "Owkin", "domaine": "IA pour la sante / decouverte de medicaments", "ville": "Paris / New York", "employes_linkedin": 462, "confiance": "confirme", "source": "https://www.linkedin.com/company/owkin"},
+    {"nom": "Poolside", "domaine": "IA pour le code (LLM)", "ville": "Paris", "employes_linkedin": 345, "confiance": "confirme", "source": "https://www.linkedin.com/company/poolsideai"},
+    {"nom": "iAdvize", "domaine": "IA conversationnelle (relation client)", "ville": "Nantes", "employes_linkedin": 230, "confiance": "confirme", "source": "https://www.linkedin.com/company/iadvize"},
+    {"nom": "Meero", "domaine": "IA traitement / retouche photo", "ville": "Paris", "employes_linkedin": 200, "confiance": "estime", "source": "https://www.linkedin.com/company/meero"},
+    {"nom": "Doctrine", "domaine": "IA juridique (legaltech)", "ville": "Paris", "employes_linkedin": 180, "confiance": "estime", "source": "https://www.linkedin.com/company/doctrine"},
+    {"nom": "Prophesee", "domaine": "Vision neuromorphique (IA embarquee)", "ville": "Paris", "employes_linkedin": 130, "confiance": "confirme", "source": "https://www.linkedin.com/company/chronocam"},
+    {"nom": "Nabla", "domaine": "IA assistant clinique (sante)", "ville": "Paris", "employes_linkedin": 120, "confiance": "estime", "source": "https://www.linkedin.com/company/nabla-technologies"},
+    {"nom": "H Company", "domaine": "Agents IA / automatisation", "ville": "Paris", "employes_linkedin": 80, "confiance": "estime", "source": "https://www.linkedin.com/company/hcompany-ai"},
+    {"nom": "Aqemia", "domaine": "IA + physique quantique (drug discovery)", "ville": "Paris", "employes_linkedin": 71, "confiance": "confirme", "source": "https://www.linkedin.com/company/aqemia"},
+    {"nom": "LightOn", "domaine": "IA generative pour l'entreprise (LLM)", "ville": "Paris", "employes_linkedin": 70, "confiance": "estime", "source": "https://www.linkedin.com/company/lighton"},
+    {"nom": "Dust", "domaine": "Agents IA pour l'entreprise", "ville": "Paris", "employes_linkedin": 66, "confiance": "confirme", "source": "https://www.linkedin.com/company/dust-tt"},
+    {"nom": "Bioptimus", "domaine": "Modeles de fondation pour la biologie", "ville": "Paris", "employes_linkedin": 60, "confiance": "estime", "source": "https://www.linkedin.com/company/bioptimus"},
+    {"nom": "Golem.ai", "domaine": "IA traitement du langage (NLP)", "ville": "Paris", "employes_linkedin": 40, "confiance": "estime", "source": "https://www.linkedin.com/company/golem.ai"},
+    {"nom": "Kyutai", "domaine": "Laboratoire de recherche IA open-science", "ville": "Paris", "employes_linkedin": 35, "confiance": "estime", "source": "https://www.linkedin.com/company/kyutai"}
+  ]
+}
